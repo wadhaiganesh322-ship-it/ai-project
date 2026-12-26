@@ -1,1 +1,2 @@
-this is my ai factory
+AI PROJECTS
+
